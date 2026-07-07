@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Glassmorphism Calendar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Calendar Container -->
+    <div class="calendar-container">
+
+        <!-- Header -->
+        <div class="header">
+
+            <button id="prev" class="nav-btn">
+                &#10094;
+            </button>
+
+            <div class="month-year">
+                <h1 id="month"></h1>
+                <p id="year"></p>
+            </div>
+
+            <button id="next" class="nav-btn">
+                &#10095;
+            </button>
+
+        </div>
+
+        <!-- Weekdays -->
+        <div class="weekdays">
+
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+
+        </div>
+
+        <!-- Calendar Days -->
+        <div class="days" id="calendar"></div>
+
+        <!-- Selected Date -->
+        <div class="selected-box">
+
+            <h3>Selected Date</h3>
+
+            <p id="selectedDate">
+                Click any date
+            </p>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+
+            <div class="today-info">
+
+                <h3>Today</h3>
+
+                <p id="todayDay"></p>
+
+                <p id="todayDate"></p>
+
+            </div>
+
+            <div class="clock" id="clock">
+
+                00:00:00 AM
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
